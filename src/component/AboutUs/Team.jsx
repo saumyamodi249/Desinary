@@ -16,7 +16,7 @@ const Team = () => {
   return (
     <section className="w-full overflow-hidden bg-[var(--theme-bg)] py-10 md:py-14 lg:py-[80px] transition-colors duration-300">
 
-      <div className="mx-auto mb-8 md:mb-10 w-full max-w-[1520px] px-4 md:px-10 lg:px-[120px]">
+      <div className="mx-auto mb-8 md:mb-10 w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px]">
         <div className="flex flex-col items-center text-center lg:grid lg:grid-cols-2 lg:items-start lg:gap-10 lg:text-left">
 
           <div className="w-full text-center lg:text-left">

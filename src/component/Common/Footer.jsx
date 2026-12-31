@@ -61,7 +61,7 @@ export default function Footer() {
       </div>
 
       <div className="bg-black text-[var(--theme-footer-body-text)]">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 lg:grid-cols-4 gap-8 md:gap-10 px-4 md:px-10 lg:px-6 py-12 md:py-14 text-center lg:text-left">
+        <div className="mx-auto grid w-full max-w-[1600px] grid-cols-1 lg:grid-cols-4 gap-8 md:gap-10 px-4 md:px-10 lg:px-[120px] py-12 md:py-14 text-center lg:text-left">
 
           <motion.div
             initial={reveal.initial}

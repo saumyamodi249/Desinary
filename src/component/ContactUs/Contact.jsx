@@ -15,7 +15,7 @@ const Contact = () => {
 
   return (
     <section className="w-full bg-[var(--theme-Contact-bg)] transition-colors duration-300">
-      <div className="mx-auto flex w-full max-w-[1680px] flex-col gap-10 md:gap-14 lg:gap-[115px] px-4 md:px-10 lg:px-[120px] pt-10 md:pt-14 lg:pt-[90px] pb-12 md:pb-16 lg:pb-[91px] lg:flex-row">
+      <div className="mx-auto flex w-full max-w-[1600px] flex-col gap-10 md:gap-14 lg:gap-[115px] px-4 md:px-10 lg:px-[120px] pt-10 md:pt-14 lg:pt-[90px] pb-12 md:pb-16 lg:pb-[91px] lg:flex-row">
 
         <div className="flex w-full flex-1 flex-col gap-8 md:gap-10 lg:gap-16 py-0 lg:py-[9.5px]">
 

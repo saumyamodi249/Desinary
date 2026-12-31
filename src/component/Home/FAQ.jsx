@@ -1,22 +1,19 @@
-import { motion } from "motion/react";
 import { IoIosArrowDown } from "react-icons/io";
 import { FaAngleUp } from "react-icons/fa6";
 import { faq } from "../../data/Home";
 import { useFaqAccordion } from "../../hooks/Home";
-import { FAQ_SECTION_MOTION } from "../../animation/Home";
 
 export default function FAQ() {
   const { open, toggleItem } = useFaqAccordion(0);
 
   return (
-    <motion.section
-      {...FAQ_SECTION_MOTION}
-      className="w-full px-4 md:px-10 lg:px-[120px] py-12 md:py-16 lg:py-[108px]"
+    <section
+      className="w-full py-12 md:py-16 lg:py-[108px]"
       style={{
         backgroundColor: "var(--theme-FAQ-bg)",
       }}
     >
-      <div className="mx-auto max-w-[1400px]">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px]">
 
         <div className="text-center">
           <h2
@@ -124,7 +121,7 @@ export default function FAQ() {
 
       </div>
 
-    </motion.section>
+    </section>
 
   );
 }

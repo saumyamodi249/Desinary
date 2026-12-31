@@ -4,9 +4,9 @@ import { getFeatureItemMotion } from "../../animation/Home";
 
 export default function Features() {
   return (
-    <section className="w-full bg-[var(--theme-bg-primary)] px-4 md:px-10 lg:px-[120px] py-12 md:py-16 lg:py-[108px]">
+    <section className="w-full bg-[var(--theme-bg-primary)] py-12 md:py-16 lg:py-[108px]">
 
-      <div className="mx-auto w-full max-w-[1480px]">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px]">
 
         <div className="flex flex-col justify-between items-center lg:items-start text-center lg:text-left lg:flex-row gap-4 lg:gap-8">
 

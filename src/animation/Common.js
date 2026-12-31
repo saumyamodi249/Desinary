@@ -1,3 +1,5 @@
+const SMOOTH_EASE = [0.22, 1, 0.36, 1];
+
 export const PAGE_TRANSITION_VARIANTS = {
   initial: {
     opacity: 0,
@@ -7,16 +9,16 @@ export const PAGE_TRANSITION_VARIANTS = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.42,
-      ease: [0.22, 1, 0.36, 1],
+      duration: 0.6,
+      ease: SMOOTH_EASE,
     },
   },
   exit: {
     opacity: 0,
-    y: -12,
+    y: -10,
     transition: {
-      duration: 0.26,
-      ease: [0.22, 1, 0.36, 1],
+      duration: 0.35,
+      ease: SMOOTH_EASE,
     },
   },
 };
@@ -24,7 +26,7 @@ export const PAGE_TRANSITION_VARIANTS = {
 export const FOOTER_REVEAL_MOTION = {
   initial: {
     opacity: 0,
-    y: 70,
+    y: 30,
   },
   whileInView: {
     opacity: 1,
@@ -32,27 +34,33 @@ export const FOOTER_REVEAL_MOTION = {
   },
   viewport: {
     once: true,
-    amount: 0.15,
+    amount: 0.1,
   },
   transition: {
-    duration: 0.9,
-    ease: [0.22, 1, 0.36, 1],
+    duration: 1.0,
+    ease: SMOOTH_EASE,
   },
 };
 
 export const FOOTER_BUTTON_MOTION = {
   whileHover: {
-    y: -4,
+    y: -3,
+    transition: { duration: 0.32, ease: SMOOTH_EASE },
   },
   whileTap: {
     scale: 0.97,
   },
 };
 
-export const getFooterItemMotion = (delay = 0, { y = 30, duration = 0.65, hoverY } = {}) => ({
+export const getFooterItemMotion = (
+  delay = 0,
+  { y = 20, duration = 0.85, hoverY } = {}
+) => ({
   initial: { opacity: 0, y },
   whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, amount: 0.2 },
-  transition: { duration, delay, ease: [0.22, 1, 0.36, 1] },
-  ...(hoverY !== undefined ? { whileHover: { y: hoverY } } : {}),
+  viewport: { once: true, amount: 0.1 },
+  transition: { duration, delay: delay * 0.85, ease: SMOOTH_EASE },
+  ...(hoverY !== undefined
+    ? { whileHover: { y: hoverY, transition: { duration: 0.3, ease: SMOOTH_EASE } } }
+    : {}),
 });

@@ -12,10 +12,10 @@ export default function TransformBanner() {
       <img
         src={transformBanner.image}
         alt="Interior transformed with Desinary"
-        className="h-[260px] md:h-[380px] lg:h-full w-full object-cover"
+        className="h-[260px] md:h-[380px] lg:h-[520px] w-full object-cover"
       />
 
-      <div className="absolute inset-0 flex items-center justify-center p-4 md:p-8 lg:pr-[263px] lg:pl-[275px] lg:pt-[234px] lg:pb-[222px]">
+      <div className="absolute inset-0 flex items-center justify-center p-4 md:p-8 lg:p-0">
 
         <motion.div
           {...TRANSFORM_BANNER_MOTION}

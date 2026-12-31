@@ -32,9 +32,10 @@ export default function Hero() {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 left-0 w-[32%] bg-gradient-to-r from-white via-white/95 to-transparent"
+        className="pointer-events-none absolute inset-y-0 left-0 w-[18%] bg-gradient-to-r from-white via-white/80 to-transparent"
       />
 
+      <div className="relative z-10 mx-auto flex w-full max-w-[1600px] flex-1 flex-col justify-between">
       <div
         className="relative z-10 w-full px-4 pt-10 pb-3 md:px-10 md:pt-14 md:pb-5 lg:w-[70%] lg:px-[120px] lg:pt-[93px] lg:pb-[207px]"
       >
@@ -93,7 +94,7 @@ export default function Hero() {
 
       <div className="relative mx-auto w-full">
         <div
-          className="relative z-20 flex w-full flex-col items-center px-4 pb-3 md:px-10 md:pb-5 lg:items-start lg:px-[118px] lg:pb-[22px]"
+          className="relative z-20 flex w-full flex-col items-center px-4 pb-3 md:px-10 md:pb-5 lg:items-start lg:px-[120px] lg:pb-[22px]"
         >
 
           <div
@@ -105,7 +106,9 @@ export default function Hero() {
                 {...getHeroAvatarMotion(avatar.delay)}
                 src={avatar.src}
                 alt={avatar.alt}
-                className={`relative ${avatar.zIndex} ${                   index > 0 ? "-ml-2 md:-ml-2 lg:-ml-4" : ""                 } cursor-pointer rounded-full border-2 border-[var(--theme-hero-accent)] object-cover h-[34px] w-[34px] md:h-[32px] md:w-[32px] lg:h-[58px] lg:w-[58px] lg:border-[3px]`}
+                className={`relative ${avatar.zIndex} ${
+                   index > 0 ? "-ml-2 md:-ml-2 lg:-ml-4" : ""
+                 } cursor-pointer rounded-full border-2 border-[var(--theme-hero-accent)] object-cover h-[34px] w-[34px] md:h-[32px] md:w-[32px] lg:h-[58px] lg:w-[58px] lg:border-[3px]`}
               />
             ))}
           </div>
@@ -135,6 +138,8 @@ export default function Hero() {
           </motion.div>
 
         </div>
+
+      </div>
 
       </div>
 

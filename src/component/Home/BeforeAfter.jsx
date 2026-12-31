@@ -16,7 +16,8 @@ export default function BeforeAfter() {
   } = useBeforeAfterSlider();
 
   return (
-    <section className="mx-auto bg-[var(--theme-bg-page)] px-4 md:px-10 lg:px-[120px] py-12 md:py-16 lg:py-[108px] text-center">
+    <section className="w-full bg-[var(--theme-bg-page)] py-12 md:py-16 lg:py-[108px] text-center">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px]">
 
       <h2 className="font-poppins text-[24px] md:text-[36px] lg:text-5xl font-semibold text-[var(--theme-BeforeAfter-title)] leading-tight md:leading-snug">
         {beforeAfter.titlePrefix}
@@ -116,6 +117,8 @@ export default function BeforeAfter() {
         </div>
 
       </motion.div>
+
+      </div>
 
     </section>
 

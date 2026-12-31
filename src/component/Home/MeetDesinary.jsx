@@ -27,12 +27,12 @@ function AnimatedStat({ value }) {
 export default function MeetDesinary() {
   return (
     <section className="meet-desinary-page w-full pb-12 md:pb-20 lg:pb-[108px]">
-      <div className="px-4 md:px-4 lg:px-[120px] pt-12 md:pt-16 lg:pt-[108px] pb-8 md:pb-12 lg:pb-[60px]">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px] pt-12 md:pt-16 lg:pt-[108px] pb-8 md:pb-12 lg:pb-[60px]">
 
-        <div className="mx-auto grid max-w-[1140px] grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
 
           <div className="flex w-full items-center justify-center mx-auto lg:max-w-[600px] lg:items-start lg:justify-start lg:mx-0">
-            <h2 className="w-full text-center text-[24px] font-semibold text-[var(--theme-title-text)] mb-6 md:text-[36px] md:leading-[1.3] lg:max-w-[750px] lg:text-left lg:text-[48px] lg:leading-tight lg:-translate-x-16 lg:-translate-y-4">
+            <h2 className="w-full text-center text-[24px] font-semibold text-[var(--theme-title-text)] mb-6 md:text-[36px] md:leading-[1.3] lg:max-w-[750px] lg:text-left lg:text-[48px] lg:leading-tight">
               <div className="block">
                 <div className="inline text-[var(--theme-accent-text)]">
                   {meetDesinary.titleHighlight}
@@ -66,7 +66,7 @@ export default function MeetDesinary() {
 
       </div>
 
-      <div className="mx-auto w-full max-w-[1270px] bg-transparent lg:bg-[var(--theme-bg-MeetDesinary-description)] px-4 md:px-10 lg:px-0">
+      <div className="mx-auto w-full max-w-[1600px] bg-transparent px-4 md:px-10 lg:px-[120px]">
         <div className="w-full rounded-xl md:rounded-lg lg:rounded-sm border border-[var(--theme-bg-MeetDesinary-border)] bg-[var(--theme-bg-MeetDesinary-box)] py-3 md:py-4 lg:py-[16px] px-3 md:px-6 lg:pl-[89px] lg:pr-[90px] shadow-sm">
 
           <div className="relative mx-auto grid grid-cols-2 md:flex max-w-[1140px] items-center justify-between gap-0">

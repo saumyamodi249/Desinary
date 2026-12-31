@@ -12,7 +12,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
     <header
       className="relative z-40 w-full border-b border-[var(--theme-border-color)] bg-[var(--theme-bg-primary)] shadow-[0_4px_20px_rgba(0,0,0,0.08)] dark:shadow-[0_4px_20px_rgba(0,0,0,0.4)] transition-colors duration-300"
     >
-      <nav className="w-full px-4 md:px-10 lg:px-[120px] py-3.5 md:py-3 flex items-center justify-between gap-2 md:gap-4">
+      <nav className="mx-auto w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px] py-3.5 md:py-3 flex items-center justify-between gap-2 md:gap-4">
 
         <div className="flex-shrink-0">
           <Link to="/" className="w-full">
@@ -40,7 +40,10 @@ export default function Navbar({ darkMode, setDarkMode }) {
               <Link
                 key={link.label}
                 to={link.href}
-                className={`text-xs lg:text-sm font-normal px-3 xl:px-4 py-[10px] border-b-2 whitespace-nowrap transition-colors duration-200 ${active ? "text-[var(--theme-btn-bg)] border-[var(--theme-btn-bg)]" : "text-[var(--theme-title-text)] border-transparent hover:text-[var(--theme-btn-bg)] hover:border-transparent" }`}
+                className={`text-xs lg:text-sm font-normal px-3 xl:px-4 py-[10px] border-b-2 whitespace-nowrap transition-colors duration-200 ${active
+ ? "text-[var(--theme-btn-bg)] border-[var(--theme-btn-bg)]"
+ : "text-[var(--theme-title-text)] border-transparent hover:text-[var(--theme-btn-bg)] hover:border-transparent"
+ }`}
               >
                 {link.label}
               </Link>
@@ -122,7 +125,10 @@ export default function Navbar({ darkMode, setDarkMode }) {
                 <Link
                   key={link.label}
                   to={link.href}
-                  className={`text-xs lg:text-sm font-normal px-2 pt-0 pb-[5px] border-b transition-colors duration-200 ${active ? "text-[var(--theme-btn-bg)] border-[var(--theme-btn-bg)]" : "text-[var(--theme-title-text)] border-transparent hover:text-[var(--theme-btn-bg)] hover:border-transparent" }`}
+                  className={`text-xs lg:text-sm font-normal px-2 pt-0 pb-[5px] border-b transition-colors duration-200 ${active
+ ? "text-[var(--theme-btn-bg)] border-[var(--theme-btn-bg)]"
+ : "text-[var(--theme-title-text)] border-transparent hover:text-[var(--theme-btn-bg)] hover:border-transparent"
+ }`}
                 >
                   {link.label}
                 </Link>

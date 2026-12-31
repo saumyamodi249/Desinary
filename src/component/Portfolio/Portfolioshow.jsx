@@ -8,14 +8,15 @@ import {
 import { usePortfolioFilter } from "../../hooks/Portfolio";
 import { getResponsiveSpan } from "../../utils/Portfolio";
 import { resolvePublicPath } from "../../utils/Common";
-import { PORTFOLIO_ITEM_MOTION } from "../../animation/Portfolio";
+import { getPortfolioItemMotion } from "../../animation/Portfolio";
 
 const Portfolioshow = () => {
   const { activeCategory, setActiveCategory, filteredData } =
     usePortfolioFilter(portfolioData, "All");
 
   return (
-    <section className="w-full bg-[var(--theme-Portfolio-bg)] px-4 md:px-10 lg:px-[120px] pt-8 md:pt-14 lg:pt-[89.81px] pb-12 md:pb-16 lg:pb-[108px]">
+    <section className="w-full bg-[var(--theme-Portfolio-bg)] pt-8 md:pt-14 lg:pt-[89.81px] pb-12 md:pb-16 lg:pb-[108px]">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px]">
 
       <div className="flex flex-col items-center lg:flex-row lg:justify-between lg:items-start gap-4 lg:gap-8">
 
@@ -68,9 +69,9 @@ const Portfolioshow = () => {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
-        {filteredData.map((item) => (
+        {filteredData.map((item, index) => (
           <motion.div
-            {...PORTFOLIO_ITEM_MOTION}
+            {...getPortfolioItemMotion(index)}
             key={item.id}
             className={`w-full overflow-hidden rounded-xl lg:rounded-md ${getResponsiveSpan(               item.className             )}`}
           >
@@ -84,6 +85,8 @@ const Portfolioshow = () => {
           </motion.div>
 
         ))}
+      </div>
+
       </div>
 
     </section>

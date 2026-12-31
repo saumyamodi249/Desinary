@@ -1,98 +1,92 @@
+const SMOOTH_EASE = [0.22, 1, 0.36, 1];
+
 export const HERO_TITLE_LINE1_MOTION = {
-  initial: { opacity: 0, y: 170 },
+  initial: { opacity: 0, y: 32 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay: 0, ease: "easeOut" },
-  viewport: { amount: 0.2, once: true },
+  transition: { duration: 1.05, delay: 0, ease: SMOOTH_EASE },
+  viewport: { amount: 0.1, once: true },
 };
 
 export const HERO_TITLE_LINE2_MOTION = {
-  initial: { opacity: 0, y: 170 },
+  initial: { opacity: 0, y: 32 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay: 0.25, ease: "easeOut" },
-  viewport: { amount: 0.2, once: true },
+  transition: { duration: 1.05, delay: 0.18, ease: SMOOTH_EASE },
+  viewport: { amount: 0.1, once: true },
 };
 
 export const HERO_DESC_MOTION = {
-  initial: { opacity: 0, y: 170 },
+  initial: { opacity: 0, y: 26 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay: 0.25, ease: "easeOut" },
-  viewport: { amount: 0.2, once: true },
+  transition: { duration: 1.0, delay: 0.32, ease: SMOOTH_EASE },
+  viewport: { amount: 0.1, once: true },
 };
 
 export const HERO_BUTTON_MOTION = {
-  initial: { opacity: 0, y: 30 },
+  initial: { opacity: 0, y: 22 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay: 0.4, ease: "easeInOut" },
-  viewport: { amount: 0.2, once: true },
+  whileHover: { y: -2, transition: { duration: 0.3, ease: SMOOTH_EASE } },
+  whileTap: { scale: 0.97 },
+  transition: { duration: 0.9, delay: 0.46, ease: SMOOTH_EASE },
+  viewport: { amount: 0.1, once: true },
 };
 
 export const getHeroAvatarMotion = (delay = 0) => ({
-  initial: { opacity: 0, y: 70 },
+  initial: { opacity: 0, y: 24 },
   whileInView: { opacity: 1, y: 0 },
-  whileHover: { y: -8, scale: 1.1 },
-  transition: { duration: 0.6, delay, ease: "easeOut" },
-  viewport: { once: true, amount: 0, margin: "0px 0px -50px 0px" },
+  whileHover: { y: -6, scale: 1.08, transition: { duration: 0.35, ease: SMOOTH_EASE } },
+  transition: { duration: 0.9, delay: delay * 0.8, ease: SMOOTH_EASE },
+  viewport: { once: true, amount: 0, margin: "0px 0px -20px 0px" },
 });
 
 export const HERO_CLIENT_COUNT_MOTION = {
-  initial: { opacity: 0, y: 40 },
+  initial: { opacity: 0, y: 22 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.9, delay: 0.6, ease: [0.22, 1, 0.36, 1] },
-  viewport: { once: true, amount: 0, margin: "0px 0px -50px 0px" },
+  transition: { duration: 0.95, delay: 0.48, ease: SMOOTH_EASE },
+  viewport: { once: true, amount: 0, margin: "0px 0px -20px 0px" },
 };
 
 export const MEET_STAT_MOTION = {
-  initial: { opacity: 0, y: 35 },
+  initial: { opacity: 0, y: 24 },
   whileInView: { opacity: 1, y: 0 },
-  transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] },
-  viewport: { once: true, amount: 0.3 },
+  transition: { duration: 0.95, ease: SMOOTH_EASE },
+  viewport: { once: true, amount: 0.15 },
 };
 
 export const JOURNEY_IMAGE_MOTION = {
   initial: { scale: 1 },
-  whileInView: { scale: 1.08 },
-  whileHover: { scale: 1.12 },
-  transition: { duration: 1.2, ease: [0.22, 1, 0.36, 1] },
-  viewport: { once: true, amount: 0.35 },
+  whileInView: { scale: 1.05 },
+  whileHover: { scale: 1.08, transition: { duration: 0.7, ease: SMOOTH_EASE } },
+  transition: { duration: 1.35, ease: SMOOTH_EASE },
+  viewport: { once: true, amount: 0.2 },
 };
 
 export const getFeatureItemMotion = (index) => ({
-  initial: { opacity: 0, y: 60 },
+  initial: { opacity: 0, y: 30 },
   whileInView: { opacity: 1, y: 0 },
   transition: {
-    duration: 0.9,
+    duration: 1.0,
     delay: index * 0.14,
-    ease: [0.22, 1, 0.36, 1],
+    ease: SMOOTH_EASE,
   },
-  viewport: { once: true, amount: 0.2 },
+  viewport: { once: true, amount: 0.1 },
 });
 
 export const TRANSFORM_BANNER_MOTION = {
-  initial: { opacity: 0, scale: 0.92 },
-  whileInView: { opacity: 1, scale: 1 },
-  transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] },
-  viewport: { once: true, amount: 0.2 },
+  initial: { opacity: 0, scale: 0.95, y: 20 },
+  whileInView: { opacity: 1, scale: 1, y: 0 },
+  transition: { duration: 1.05, ease: SMOOTH_EASE },
+  viewport: { once: true, amount: 0.15 },
 };
 
 export const BEFORE_AFTER_CONTAINER_MOTION = {
-  initial: { opacity: 0, scale: 1 },
-  whileInView: { opacity: 1, scale: 1 },
   viewport: { once: true, amount: 0.2 },
-  transition: { duration: 0.6, ease: "easeOut" },
 };
 
 export const BEFORE_AFTER_SPLIT_ANIMATION = {
   keyframes: [50, 85, 15, 50],
   options: {
-    duration: 2.5,
+    duration: 2.8,
     times: [0, 0.28, 0.72, 1],
-    ease: "easeInOut",
+    ease: [0.45, 0, 0.55, 1],
   },
-};
-
-export const FAQ_SECTION_MOTION = {
-  initial: { opacity: 0, y: 40 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, amount: 0.2 },
-  transition: { duration: 0.7, ease: "easeOut" },
 };

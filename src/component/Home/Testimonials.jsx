@@ -21,7 +21,7 @@ export default function Testimonials() {
   return (
     <section className="w-full overflow-hidden bg-[var(--theme-about-us-bg)] py-12 md:py-16 lg:py-[108px]">
 
-      <div className="mx-auto w-full max-w-[1520px] px-4 md:px-4 lg:px-[120px]">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-4 lg:px-[120px]">
         <div className="flex flex-col items-center text-center lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start lg:text-left">
 
           <div>

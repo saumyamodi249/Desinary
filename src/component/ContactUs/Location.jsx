@@ -3,8 +3,8 @@ import { Location as locationData } from "../../data/ContactUs";
 
 const Location = () => {
   return (
-    <section className="w-full bg-[var(--theme-loction-bg)] px-4 md:px-10 lg:px-[120px] pt-10 md:pt-14 lg:pt-20 pb-12 md:pb-16 lg:pb-[146.5px] transition-colors duration-300">
-      <div className="mx-auto flex w-full max-w-[1680px] flex-col lg:flex-row items-start gap-8 md:gap-10 lg:gap-[60px]">
+    <section className="w-full bg-[var(--theme-loction-bg)] pt-10 md:pt-14 lg:pt-20 pb-12 md:pb-16 lg:pb-[146.5px] transition-colors duration-300">
+      <div className="mx-auto flex w-full max-w-[1600px] px-4 md:px-10 lg:px-[120px] flex-col lg:flex-row items-start gap-8 md:gap-10 lg:gap-[60px]">
 
         <div className="w-full lg:w-[55%] shrink-0">
           <iframe

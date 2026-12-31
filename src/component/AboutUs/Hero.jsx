@@ -11,7 +11,7 @@ const Hero = () => {
           {[1, 2].map((lineNumber) => (
             <div
               key={lineNumber}
-              className={`inline ${lineNumber === 2 ? "block xl:whitespace-nowrap" : "block"}`}
+              className={lineNumber === 2 ? "block xl:whitespace-nowrap" : "block"}
             >
               {heroData.title
                 .filter((part) => part.line === lineNumber)
