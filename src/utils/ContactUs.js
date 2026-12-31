@@ -1,7 +1,3 @@
-// ============================================================
-// src/utils/ContactUs.js — validation & styling helpers for ContactUs.
-// ============================================================
-
 export const FIRST_NAME_REGEX = /^[a-zA-Z0-9]+$/;
 export const LAST_NAME_REGEX = /^[a-zA-Z]+$/;
 export const EMAIL_SHAPE_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

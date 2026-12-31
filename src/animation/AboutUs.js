@@ -1,7 +1,3 @@
-// ============================================================
-// src/animation/AboutUs.js — motion configs for AboutUs sections.
-// ============================================================
-
 export const ABOUT_HERO_IMAGE_MOTION = {
   initial: { scale: 1, y: 0 },
   whileInView: { scale: 1.05, y: 0 },

@@ -1,7 +1,3 @@
-// ============================================================
-// src/hooks/AboutUs.js — custom hooks for AboutUs page sections.
-// ============================================================
-
 import { useLayoutEffect, useRef, useState } from "react";
 import { useWheelSwiper } from "./Common";
 

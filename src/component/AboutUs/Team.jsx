@@ -15,10 +15,10 @@ const Team = () => {
 
   return (
     <section className="w-full overflow-hidden bg-[var(--theme-bg)] py-10 md:py-14 lg:py-[80px] transition-colors duration-300">
-      {/* ================= HEADER ================= */}
+
       <div className="mx-auto mb-8 md:mb-10 w-full max-w-[1520px] px-4 md:px-10 lg:px-[120px]">
         <div className="flex flex-col items-center text-center lg:grid lg:grid-cols-2 lg:items-start lg:gap-10 lg:text-left">
-          {/* TITLE */}
+
           <div className="w-full text-center lg:text-left">
             <h2 className="text-[24px] md:text-[34px] lg:text-[48px] font-semibold leading-[1.3] text-[var(--theme-magic-title)]">
               {Array.isArray(teamData.heading) ? (
@@ -33,23 +33,26 @@ const Team = () => {
                   >
                     {part.text}
                   </span>
+
                 ))
               ) : (
                 teamData.heading
               )}
             </h2>
+
           </div>
 
-          {/* DESCRIPTION */}
           <div className="w-full mt-3 md:mt-4 lg:mt-0 text-center lg:text-left lg:pt-2 lg:pl-20">
             <p className="max-w-[350px] md:max-w-2xl lg:max-w-[500px] mx-auto lg:mx-0 text-[12px] md:text-[12px] leading-[1.7] text-[var(--theme-magic-description)]">
               {teamData.description}
             </p>
+
           </div>
+
         </div>
+
       </div>
 
-      {/* ================= SLIDER ================= */}
       <div ref={sliderContainerRef} className="relative w-full">
         <Swiper
           modules={[Pagination]}
@@ -88,28 +91,9 @@ const Team = () => {
             return (
               <SwiperSlide key={member.id} className="!h-auto">
                 <div
-                  className={`
-                    team-card
-                    flex
-                    w-full
-                    flex-col
-                    rounded-xl
-                    lg:rounded-md
-                    border
-                    border-[var(--theme-about-us-border)]
-                    bg-[var(--theme-box)]
-                    p-6
-                    md:p-8
-                    transition-all
-                    duration-300
-                    ease-in-out
-                    hover:border-[var(--theme-vision-mission-story-hover-border)]
-                    hover:bg-[var(--theme-vision-mission-story-hover-box)]
-
-                    ${isExpanded ? "h-auto lg:min-h-[520px]" : "h-[328px]"}
-                  `}
+                  className={`team-card flex w-full flex-col rounded-xl lg:rounded-md border border-[var(--theme-about-us-border)] bg-[var(--theme-box)] p-6 md:p-8 transition-all duration-300 ease-in-out hover:border-[var(--theme-vision-mission-story-hover-border)] hover:bg-[var(--theme-vision-mission-story-hover-box)] ${isExpanded ? "h-auto lg:min-h-[520px]" : "h-[328px]"}`}
                 >
-                  {/* IMAGE */}
+
                   <img
                     src={member.image || getFallbackAvatar(index)}
                     alt={member.name}
@@ -121,65 +105,39 @@ const Team = () => {
                     className="mx-auto md:mx-0 h-[88px] w-[88px] shrink-0 rounded-[6px] lg:rounded-[4px] object-cover"
                   />
 
-                  {/* NAME */}
                   <h3 className="mt-5 lg:mt-7 text-center md:text-left text-[14px] lg:text-[20px] font-medium text-[var(--theme-org)]">
                     {member.name}
                   </h3>
 
-                  {/* ROLE */}
                   <p className="mt-1 text-center md:text-left text-[12px] lg:text-[12px] font-medium text-[var(--theme-box-bio)]">
                     {member.role}
                   </p>
 
-                  {/* BIO */}
                   <p
-                    className={`
-                      mt-4
-                      lg:mt-5
-                      text-center
-                      md:text-left
-                      text-[12px]
-                      lg:text-[14px]
-                      leading-[1.7]
-                      text-[var(--theme-box-bio-description)]
-                      ${isExpanded ? "" : "line-clamp-4"}
-                    `}
+                    className={`mt-4 lg:mt-5 text-center md:text-left text-[12px] lg:text-[14px] leading-[1.7] text-[var(--theme-box-bio-description)] ${isExpanded ? "" : "line-clamp-4"}`}
                   >
                     {member.bio}
                   </p>
 
-                  {/* READ MORE / LESS */}
                   <button
                     type="button"
                     onClick={(e) => {
                       e.stopPropagation();
                       toggleReadMore(member.id);
                     }}
-                    className="
-                      mt-2
-                      mx-auto
-                      md:mx-0
-                      w-fit
-                      cursor-pointer
-                      border-0
-                      bg-transparent
-                      p-0
-                      text-[12px]
-                      font-medium
-                      text-[var(--theme-org)]
-                      underline
-                      underline-offset-2
-                    "
+                    className="mt-2 mx-auto md:mx-0 w-fit cursor-pointer border-0 bg-transparent p-0 text-[12px] font-medium text-[var(--theme-org)] underline underline-offset-2"
                   >
                     {isExpanded ? "Read less" : "Read more"}
                   </button>
+
                 </div>
+
               </SwiperSlide>
+
             );
           })}
         </Swiper>
 
-        {/* ================= CONTROLS ================= */}
         <div className="mt-8 flex w-full items-center justify-center gap-6 lg:gap-4">
           <button
             type="button"
@@ -191,18 +149,7 @@ const Team = () => {
           </button>
 
           <div
-            className="
-              team-pagination
-              !static
-              !m-0
-              !w-auto
-              !translate-x-0
-              hidden
-              lg:flex
-              items-center
-              justify-center
-              gap-2
-            "
+            className="team-pagination !static !m-0 !w-auto !translate-x-0 hidden lg:flex items-center justify-center gap-2"
           />
 
           <button
@@ -213,9 +160,13 @@ const Team = () => {
           >
             →
           </button>
+
         </div>
+
       </div>
+
     </section>
+
   );
 };
 

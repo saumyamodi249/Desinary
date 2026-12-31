@@ -1,7 +1,3 @@
-// ============================================================
-// src/animation/Home.js — motion configs for all Home sections.
-// ============================================================
-
 export const HERO_TITLE_LINE1_MOTION = {
   initial: { opacity: 0, y: 170 },
   whileInView: { opacity: 1, y: 0 },

@@ -20,20 +20,19 @@ export default function Testimonials() {
 
   return (
     <section className="w-full overflow-hidden bg-[var(--theme-about-us-bg)] py-12 md:py-16 lg:py-[108px]">
-      {/* ================= HEADER ================= */}
+
       <div className="mx-auto w-full max-w-[1520px] px-4 md:px-4 lg:px-[120px]">
         <div className="flex flex-col items-center text-center lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start lg:text-left">
-          {/* TITLE */}
+
           <div>
             <h2 className="text-2xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-[var(--theme-bg-Testimonials-title-text)] leading-snug">
-              {/* Default (mobile) & lg (laptop) break */}
+
               <span className="inline md:hidden lg:inline">
                 {testimonials.titlePrefix}
                 <br />
                 {testimonials.titleLine2Prefix}
               </span>
 
-              {/* md (tablet) break */}
               <span className="hidden md:inline lg:hidden">
                 {testimonials.titlePrefix} {testimonials.titleLine2Prefix}
                 <br />
@@ -42,19 +41,22 @@ export default function Testimonials() {
               <span className="text-[var(--theme-accent-text)]">
                 {testimonials.titleHighlight}
               </span>
+
             </h2>
+
           </div>
 
-          {/* DESCRIPTION */}
           <div className="mt-3 md:mt-4 lg:mt-0 lg:pt-3 lg:pl-12 xl:pl-20">
             <p className="w-full max-w-[480px] md:max-w-none lg:max-w-[500px] font-poppins text-xs md:text-xs lg:text-sm font-normal text-[var(--theme-bg-Testimonials-title-description)] leading-relaxed md:leading-normal lg:leading-relaxed mx-auto lg:mx-0 tracking-tight md:tracking-tight lg:tracking-normal">
               {testimonials.description}
             </p>
+
           </div>
+
         </div>
+
       </div>
 
-      {/* ================= SLIDER ================= */}
       <div
         ref={sliderContainerRef}
         className="relative mt-8 md:mt-12 lg:mt-[60px] w-full overflow-visible px-4 md:px-0"
@@ -112,34 +114,9 @@ export default function Testimonials() {
               className="!h-[160px] md:!h-[180px] lg:!h-[180px] !overflow-visible"
             >
               <div
-                className="
-                  testimonial-card
-                  relative
-                  z-0
-                  flex
-                  h-full
-                  w-full  
-                  items-center
-                  gap-4
-                  md:gap-8
-                  rounded-md
-                  border
-                  border-solid
-                  border-[var(--theme-about-us-border)]
-                  bg-[var(--theme-bg-Testimonials-bg)]
-                  p-4
-                  md:p-8
-                  lg:p-7
-                  transition-all
-                  duration-300
-                  ease-out
-                  hover:z-10
-                  hover:scale-[1.03]
-                  hover:border-[var(--theme-about-us-border-hover)]
-                  hover:bg-[var(--theme-about-us-bg)]
-                "
+                className="testimonial-card relative z-0 flex h-full w-full items-center gap-4 md:gap-8 rounded-md border border-solid border-[var(--theme-about-us-border)] bg-[var(--theme-bg-Testimonials-bg)] p-4 md:p-8 lg:p-7 transition-all duration-300 ease-out hover:z-10 hover:scale-[1.03] hover:border-[var(--theme-about-us-border-hover)] hover:bg-[var(--theme-about-us-bg)]"
               >
-                {/* IMAGE */}
+
                 <div className="h-[102px] w-[102px] md:h-[128px] md:w-[128px] shrink-0 overflow-hidden rounded-[4px]">
                   <img
                     src={review.avatar}
@@ -148,9 +125,8 @@ export default function Testimonials() {
                   />
                 </div>
 
-                {/* CONTENT */}
                 <div className="flex h-full min-w-0 flex-1 flex-col justify-between py-0.5 md:py-1">
-                  {/* STARS (TOP) */}
+
                   <div className="flex gap-1 md:gap-[6.62px]">
                     {Array.from({
                       length: review.rating,
@@ -161,94 +137,54 @@ export default function Testimonials() {
                       >
                         ★
                       </span>
+
                     ))}
                   </div>
 
-                  {/* QUOTE (MIDDLE) */}
                   <p className="line-clamp-2 font-poppins text-xs md:text-[14px] font-normal text-[var(--theme-bg-Testimonials-title-description)]">
                     {review.quote}
                   </p>
 
-                  {/* NAME (BOTTOM) */}
                   <p className="text-sm md:text-[16px] font-medium text-[var(--theme-title-text)]">
                     {review.name}
                   </p>
+
                 </div>
+
               </div>
+
             </SwiperSlide>
+
           ))}
         </Swiper>
 
-        {/* ================= CONTROLS ================= */}
         <div className="mt-7 flex w-full items-center justify-center gap-4">
-          {/* LEFT ARROW */}
+
           <button
             type="button"
             aria-label="Previous testimonial"
-            className="
-              testimonial-prev
-              !static
-              flex
-              h-8
-              w-8
-              shrink-0
-              items-center
-              justify-center
-              p-0
-              text-[24px]
-              leading-none
-              font-light
-              text-[var(--theme-testimonial-accent)]
-              lg:text-gray-400
-              transition
-              hover:text-[var(--theme-testimonial-accent)]
-            "
+            className="testimonial-prev !static flex h-8 w-8 shrink-0 items-center justify-center p-0 text-[24px] leading-none font-light text-[var(--theme-testimonial-accent)] lg:text-gray-400 transition hover:text-[var(--theme-testimonial-accent)]"
           >
             ←
           </button>
 
-          {/* DOTS */}
           <div
-            className="
-              testimonial-pagination
-              !static
-              !m-0
-              !w-auto
-              !translate-x-0
-              hidden
-              lg:flex
-              items-center
-              justify-center
-              gap-2
-            "
+            className="testimonial-pagination !static !m-0 !w-auto !translate-x-0 hidden lg:flex items-center justify-center gap-2"
           />
 
-          {/* RIGHT ARROW */}
           <button
             type="button"
             aria-label="Next testimonial"
-            className="
-              testimonial-next
-              !static
-              flex
-              h-8
-              w-8
-              shrink-0
-              items-center
-              justify-center
-              p-0
-              text-[24px]
-              leading-none
-              font-light
-              text-[var(--theme-testimonial-accent)]
-              transition
-              hover:text-[var(--theme-testimonial-accent)]
-            "
+            className="testimonial-next !static flex h-8 w-8 shrink-0 items-center justify-center p-0 text-[24px] leading-none font-light text-[var(--theme-testimonial-accent)] transition hover:text-[var(--theme-testimonial-accent)]"
           >
             →
           </button>
+
         </div>
+
       </div>
+
     </section>
+
   );
 }

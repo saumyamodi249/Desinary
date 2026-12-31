@@ -1,7 +1,3 @@
-// ============================================================
-// src/hooks/Portfolio.js — custom hooks for Portfolio page.
-// ============================================================
-
 import { useState } from "react";
 import { filterPortfolioByCategory } from "../utils/Portfolio";
 

@@ -17,7 +17,7 @@ export default function FAQ() {
       }}
     >
       <div className="mx-auto max-w-[1400px]">
-        {/* ================= HEADING ================= */}
+
         <div className="text-center">
           <h2
             className="font-[Poppins] text-2xl md:text-4xl lg:text-[48px] font-semibold text-center"
@@ -33,22 +33,11 @@ export default function FAQ() {
             >
               {faq.titleHighlight}
             </span>
+
           </h2>
 
           <p
-            className="
-              mx-auto
-              mt-4
-              md:mt-6
-              lg:mt-8
-              max-w-[850px]
-              font-[Poppins]
-              text-[14px]
-              font-normal
-              leading-[180%]
-              text-center
-              align-middle
-            "
+            className="mx-auto mt-4 md:mt-6 lg:mt-8 max-w-[850px] font-[Poppins] text-[14px] font-normal leading-[180%] text-center align-middle"
             style={{
               color: "var(--theme-FAQ-text-small)",
             }}
@@ -58,93 +47,37 @@ export default function FAQ() {
 
           {faq.subtitle2 && (
             <p
-              className="
-                mx-auto
-                max-w-[850px]
-                font-[Poppins]
-                text-[14px]
-                font-normal
-                leading-[180%]
-                text-center
-                align-middle
-              "
+              className="mx-auto max-w-[850px] font-[Poppins] text-[14px] font-normal leading-[180%] text-center align-middle"
               style={{
                 color: "var(--theme-FAQ-text-small)",
               }}
             >
               {faq.subtitle2}
             </p>
+
           )}
         </div>
 
-        {/* ================= FAQ LIST ================= */}
         <div className="mt-8 md:mt-10 lg:mt-12">
           {faq.items.map((item, i) => {
             const isOpen = open === i;
 
             return (
               <div key={item.question}>
-                {/* ================= QUESTION ================= */}
+
                 <button
                   onClick={() => toggleItem(i)}
                   aria-expanded={isOpen}
-                  className="
-                    group
-                    flex
-                    w-full
-                    items-center
-                    justify-between
-                    rounded-[4px]
-                    bg-transparent
-                    px-3
-                    md:px-4
-                    py-4
-                    md:py-5
-                    font-[Poppins]
-                    text-[16px]
-                    md:text-[18px]
-                    lg:text-[20px]
-                    font-medium
-                    text-left
-                    text-[var(--theme-FAQ-text)]
-                    transition-all
-                    duration-300
-                    hover:bg-[var(--theme-FAQ-text-hover)]
-                    hover:text-white
-                  "
+                  className="group flex w-full items-center justify-between rounded-[4px] bg-transparent px-3 md:px-4 py-4 md:py-5 font-[Poppins] text-[16px] md:text-[18px] lg:text-[20px] font-medium text-left text-[var(--theme-FAQ-text)] transition-all duration-300 hover:bg-[var(--theme-FAQ-text-hover)] hover:text-white"
                 >
                   <span
-                    className="
-                      pr-4
-                      md:pr-6
-                      font-[Poppins]
-                      text-[16px]
-                      md:text-[18px]
-                      lg:text-[20px]
-                      font-medium
-                      leading-[150%]
-                      text-[var(--theme-FAQ-text)]
-                      transition-colors
-                      duration-300
-                      group-hover:text-white
-                    "
+                    className="pr-4 md:pr-6 font-[Poppins] text-[16px] md:text-[18px] lg:text-[20px] font-medium leading-[150%] text-[var(--theme-FAQ-text)] transition-colors duration-300 group-hover:text-white"
                   >
                     {item.question}
                   </span>
 
                   <span
-                    className="
-                      flex
-                      h-6
-                      w-6
-                      shrink-0
-                      items-center
-                      justify-center
-                      text-[var(--theme-FAQ-text)]
-                      transition-colors
-                      duration-300
-                      group-hover:text-white
-                    "
+                    className="flex h-6 w-6 shrink-0 items-center justify-center text-[var(--theme-FAQ-text)] transition-colors duration-300 group-hover:text-white"
                   >
                     {isOpen ? (
                       <FaAngleUp className="text-[18px]" />
@@ -152,41 +85,29 @@ export default function FAQ() {
                       <IoIosArrowDown className="text-[18px]" />
                     )}
                   </span>
+
                 </button>
 
-                {/* ================= ANSWER ================= */}
                 {isOpen && (
                   <div
-                    className="
-                      px-3
-                      md:px-5
-                      pb-5
-                      md:pb-6
-                      pt-3
-                      md:pt-4
-                    "
+                    className="px-3 md:px-5 pb-5 md:pb-6 pt-3 md:pt-4"
                     style={{
                       borderBottom: "1px solid var(--theme-FAQ-border)",
                     }}
                   >
                     <p
-                      className="
-                    font-[Poppins]
-                    text-[14px]
-                    font-normal
-                    leading-[180%]
-                    align-middle
-                  "
+                      className="font-[Poppins] text-[14px] font-normal leading-[180%] align-middle"
                       style={{
                         color: "var(--theme-FAQ-text-small)",
                       }}
                     >
                       {item.answer}
                     </p>
+
                   </div>
+
                 )}
 
-                {/* ================= DIVIDER ================= */}
                 {!isOpen && (
                   <div
                     className="h-px w-full"
@@ -196,10 +117,14 @@ export default function FAQ() {
                   />
                 )}
               </div>
+
             );
           })}
         </div>
+
       </div>
+
     </motion.section>
+
   );
 }

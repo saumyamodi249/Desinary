@@ -12,6 +12,7 @@ const AboutUsPage = () => {
       <InvestmentBanner />
       <Team />
     </>
+
   );
 };
 

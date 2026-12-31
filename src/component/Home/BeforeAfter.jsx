@@ -17,68 +17,37 @@ export default function BeforeAfter() {
 
   return (
     <section className="mx-auto bg-[var(--theme-bg-page)] px-4 md:px-10 lg:px-[120px] py-12 md:py-16 lg:py-[108px] text-center">
-      {/* TITLE */}
+
       <h2 className="font-poppins text-[24px] md:text-[36px] lg:text-5xl font-semibold text-[var(--theme-BeforeAfter-title)] leading-tight md:leading-snug">
         {beforeAfter.titlePrefix}
         <span className="text-[var(--theme-BeforeAfter-text-org)]">
           {beforeAfter.titleHighlight}
         </span>
+
         <br className="inline md:hidden" />
         {beforeAfter.titleSuffix}
       </h2>
 
-      {/* DESCRIPTION */}
       <p className="mx-auto mt-3 md:mt-4 lg:mt-6 max-w-[390px] md:max-w-2xl lg:max-w-xl text-center font-poppins text-[12px] md:text-[12px] lg:text-[14px] font-normal text-[var(--theme-bg-BeforeAfter-description)] leading-relaxed">
         {beforeAfter.description}
       </p>
 
-      {/* BEFORE / AFTER BOX */}
       <motion.div
         ref={containerRef}
         {...BEFORE_AFTER_CONTAINER_MOTION}
         onViewportEnter={runSplitAnimation}
-        className="
-          relative
-          mx-auto
-          mt-7
-          md:mt-10
-          lg:mt-[60px]
-          h-[380px]
-          md:h-[480px]
-          lg:h-[650px]
-          w-full
-          max-w-[1600px]
-          overflow-hidden
-          rounded-md
-          
-          select-none
-        "
+        className="relative mx-auto mt-7 md:mt-10 lg:mt-[60px] h-[380px] md:h-[480px] lg:h-[650px] w-full max-w-[1600px] overflow-hidden rounded-md select-none"
       >
-        {/* AFTER IMAGE */}
+
         <img
           src={beforeAfter.after}
           alt="After Desinary redesign"
           draggable="false"
-          className="
-            pointer-events-none
-            absolute
-            inset-0
-            z-0
-            h-full
-            w-full
-            object-cover
-          "
+          className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
         />
 
-        {/* BEFORE IMAGE */}
         <div
-          className="
-            absolute
-            inset-y-0
-            left-0
-            z-10
-            overflow-hidden
-          "
+          className="absolute inset-y-0 left-0 z-10 overflow-hidden"
           style={{
             width: `${split}%`,
           }}
@@ -90,80 +59,30 @@ export default function BeforeAfter() {
             style={{
               width: `${containerWidth}px`,
             }}
-            className="
-              pointer-events-none
-              absolute
-              left-0
-              top-0
-              h-full
-              w-full
-              max-w-none
-              object-cover
-            "
+            className="pointer-events-none absolute left-0 top-0 h-full w-full max-w-none object-cover"
           />
         </div>
 
-        {/* VERTICAL DIVIDER */}
         <div
-          className="
-            pointer-events-none
-            absolute
-            inset-y-0
-            z-50
-            w-1
-            md:w-[5px]
-            lg:w-[6px]
-            -translate-x-1/2
-            bg-[var(--theme-FAQ-BeforeAfter-hover)]
-          "
+          className="pointer-events-none absolute inset-y-0 z-50 w-1 md:w-[5px] lg:w-[6px] -translate-x-1/2 bg-[var(--theme-FAQ-BeforeAfter-hover)]"
           style={{
             left: `${split}%`,
           }}
         />
 
-        {/* INVISIBLE DRAG AREA */}
         <div
           onPointerDown={handlePointerDown}
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
-          className="
-            absolute
-            inset-y-0
-            z-[60]
-            w-10
-            md:w-8
-            lg:w-5
-            -translate-x-1/2
-            cursor-ew-resize
-            touch-none
-          "
+          className="absolute inset-y-0 z-[60] w-10 md:w-8 lg:w-5 -translate-x-1/2 cursor-ew-resize touch-none"
           style={{
             left: `${split}%`,
           }}
         />
 
-        {/* BEFORE LABEL (Desktop) */}
         <div
-          className="
-            hidden
-            lg:block
-            pointer-events-none
-            absolute
-            top-1/2
-            z-40
-            -translate-x-full
-            -translate-y-1/2
-            rounded-l-md
-            bg-[var(--theme-FAQ-BeforeAfter-left-right)]
-            px-4
-            py-[10px]
-            font-poppins
-            text-[16px]
-            font-medium
-            whitespace-nowrap
-            text-white
-          "
+          className="hidden lg:block pointer-events-none absolute top-1/2 z-40 -translate-x-full -translate-y-1/2 rounded-l-md bg-[var(--theme-FAQ-BeforeAfter-left-right)] px-4 py-[10px] font-poppins text-[16px] font-medium whitespace-nowrap text-white"
           style={{
             left: `${split}%`,
           }}
@@ -171,26 +90,8 @@ export default function BeforeAfter() {
           Before
         </div>
 
-        {/* AFTER LABEL (Desktop) */}
         <div
-          className="
-            hidden
-            lg:block
-            pointer-events-none
-            absolute
-            top-1/2
-            z-40
-            -translate-y-1/2
-            rounded-r-md
-            bg-[var(--theme-FAQ-BeforeAfter-left-right)]
-            px-4
-            py-[10px]
-            font-poppins
-            text-[16px]
-            font-medium
-            whitespace-nowrap
-            text-white
-          "
+          className="hidden lg:block pointer-events-none absolute top-1/2 z-40 -translate-y-1/2 rounded-r-md bg-[var(--theme-FAQ-BeforeAfter-left-right)] px-4 py-[10px] font-poppins text-[16px] font-medium whitespace-nowrap text-white"
           style={{
             left: `${split}%`,
           }}
@@ -198,20 +99,8 @@ export default function BeforeAfter() {
           After
         </div>
 
-        {/* MOBILE & TABLET CONTROLS (< >) */}
         <div
-          className="
-            flex
-            lg:hidden
-            pointer-events-none
-            absolute
-            top-1/2
-            z-40
-            -translate-x-1/2
-            -translate-y-1/2
-            items-center
-            shadow-md
-          "
+          className="flex lg:hidden pointer-events-none absolute top-1/2 z-40 -translate-x-1/2 -translate-y-1/2 items-center shadow-md"
           style={{
             left: `${split}%`,
           }}
@@ -219,11 +108,16 @@ export default function BeforeAfter() {
           <div className="flex h-8 w-8 items-center justify-center rounded-l bg-[var(--theme-FAQ-BeforeAfter-left-right)] text-white shadow-sm border-r border-white/20">
             <FaChevronLeft className="text-[12px]" />
           </div>
+
           <div className="flex h-8 w-8 items-center justify-center rounded-r bg-[var(--theme-FAQ-BeforeAfter-left-right)] text-white shadow-sm">
             <FaChevronRight className="text-[12px]" />
           </div>
+
         </div>
+
       </motion.div>
+
     </section>
+
   );
 }

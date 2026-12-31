@@ -8,6 +8,7 @@ const ContactUsPage = () => {
       <Contact />
       <Location />
     </>
+
   );
 };
 

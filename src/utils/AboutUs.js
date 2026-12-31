@@ -1,7 +1,3 @@
-// ============================================================
-// src/utils/AboutUs.js — utility helpers for AboutUs page.
-// ============================================================
-
 export function getFallbackAvatar(index) {
   const gender = index % 2 === 0 ? "women" : "men";
   return `https://randomuser.me/api/portraits/${gender}/${(index % 50) + 10}.jpg`;

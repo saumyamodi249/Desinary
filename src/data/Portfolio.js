@@ -1,7 +1,3 @@
-// ============================================================
-// src/data/Portfolio.js — central data file for Portfolio page.
-// ============================================================
-
 export const portfolioCategories = [
   "All",
   "Living room",

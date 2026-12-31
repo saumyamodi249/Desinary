@@ -1,22 +1,3 @@
-// ============================================================
-// src/data/Home.js — single source of truth for all Home page content.
-// ============================================================
-
-/**
- * @typedef {Object} HeroData
- * @property {string} eyebrow
- * @property {string} titleLine1
- * @property {string} titleLine2Prefix
- * @property {string} titleLine2Highlight
- * @property {string} description
- * @property {string} ctaLabel
- * @property {string} clientCount
- * @property {string} clientLabel
- * @property {string[]} avatars
- * @property {string} image
- */
-
-/** @type {HeroData} */
 export const hero = {
   eyebrow: "",
   titleLine1: "Smarter Interiors Start Here",
@@ -27,6 +8,12 @@ export const hero = {
   ctaLabel: "Design now",
   clientCount: "200+",
   clientLabel: "Clients",
+  clientAvatars: [
+    { src: "/Home/1st/4th person.webp", alt: "Client", zIndex: "z-10", delay: 0 },
+    { src: "/Home/1st/3rd person.webp", alt: "Client", zIndex: "z-20", delay: 0.15 },
+    { src: "/Home/1st/2nd person.webp", alt: "Client", zIndex: "z-30", delay: 0.3 },
+    { src: "/Home/1st/1st person.webp", alt: "Client", zIndex: "z-40", delay: 0.45 },
+  ],
   avatars: [
     "https://i.pravatar.cc/64?img=32",
     "https://i.pravatar.cc/64?img=47",

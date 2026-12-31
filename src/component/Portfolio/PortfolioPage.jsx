@@ -5,6 +5,7 @@ const PortfolioPage = () => {
     <>
       <Portfolioshow />
     </>
+
   );
 };
 

@@ -7,7 +7,6 @@ html {
   overflow-x: hidden;
 }
 
-/* Minimal floating rounded scrollbar (matches screenshot 2) */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -82,7 +81,6 @@ html {
   --theme-Features-img-text-right: #656565;
   --theme-Features-heading: #020C13;
 
-
   --theme-about-us-bg: #f8f8f8;
   --theme-about-us-border: #efefef;
 
@@ -108,14 +106,11 @@ html {
   --theme-FAQ-BeforeAfter-hover: #d97967;
   --theme-FAQ-BeforeAfter-left-right: #d05741;
 
-
   --theme-bg-Testimonials-title-text: #2A110D;
   --theme-bg-Testimonials-title-description: #656565;
   --theme-bg-Testimonials-bg: #EFEFEF;
 
   --theme-bg-Footer: #EFEFEF;
-
-  /* AboutUs */
 
   --theme-bg: #ffffff;
   --theme-title: #2a110d;
@@ -130,15 +125,12 @@ html {
   --theme-vision-mission-story-hover-box: #FFFAF9;
   --theme-vision-mission-story-hover-border: #d97967;
 
-
   --theme-magic-title: #2a110d;
   --theme-magic-description: #656565;
   --theme-box: #efefef;
   --theme-box-name: #d97967;
   --theme-box-bio: #2a110d;
   --theme-box-bio-description: #656565;
-
-  /* ContactUs */
 
   --theme-Contact-bg: #FFFAF9;
   --theme-Contact-title: #2A110D;
@@ -157,8 +149,6 @@ html {
   --theme-loction-org: #D97967;
   --theme-loction-description: #656565;
 
-  /* Portfolio */
-
   --theme-Portfolio-bg: #FFFFFF;
   --theme-Portfolio-title: #2A110D;
   --theme-Portfolio-org: #D05741;
@@ -168,7 +158,6 @@ html {
   --theme-portfolio-btn-bg-hover: #B64C38;
   --theme-portfolio-btn-bg: #fffaf9;
 
-  /* Shared & Semantic */
   --theme-app-bg: #ffffff;
   --theme-error: #FF4D4F;
   --theme-counter-text: #999999;
@@ -205,7 +194,6 @@ html {
   --theme-bg-MeetDesinary-box: #2a2a2a;
   --theme-bg-MeetDesinary-box-text: #D97967;
 
-
   --theme-card-bg: #2a2a2a;
   --theme-bg-journey: #303030;
   --theme-bg-journey-inside: #3e3e3e;
@@ -228,7 +216,6 @@ html {
   --theme-about-us-border: #303030;
   --theme-about-us-bg-hover: #333333;
   --theme-about-us-border-hover: #7b7b7b;
-  /* 1 */
 
   --theme-Footer-text: #ffffff;
   --theme-Footer-text-small: #bbbbbb;
@@ -241,7 +228,6 @@ html {
   --theme-FAQ-hover-text: #ffffff;
   --theme-FAQ-border: #3a3a3a;
 
-  /* 3 down all changes */
   --theme-bg-page: #1C1C1C;
   --theme-BeforeAfter-title: #FFFFFF;
   --theme-BeforeAfter-text-org: #d97967;
@@ -250,14 +236,11 @@ html {
   --theme-FAQ-BeforeAfter-hover: #d97967;
   --theme-FAQ-BeforeAfter-left-right: #d05741;
 
-
   --theme-bg-Testimonials-title-text: #FFFFFF;
   --theme-bg-Testimonials-title-description: #BBBBBB;
   --theme-bg-Testimonials-bg: #2A2A2A;
 
   --theme-bg-Footer: #303030;
-
-  /* AboutUs */
 
   --theme-bg: #1C1C1C;
   --theme-title: #ffffff;
@@ -272,15 +255,12 @@ html {
   --theme-vision-mission-story-hover-box: #303030;
   --theme-vision-mission-story-hover-border: #BBBBBB;
 
-
   --theme-magic-title: #ffffff;
   --theme-magic-description: #BBBBBB;
   --theme-box: #3E3E3E;
   --theme-box-name: #d97967;
   --theme-box-bio: #ffffff;
   --theme-box-bio-description: #BBBBBB;
-
-  /* ContactUs */
 
   --theme-Contact-bg: #303030;
   --theme-Contact-title: #FFFFFF;
@@ -299,8 +279,6 @@ html {
   --theme-loction-org: #D97967;
   --theme-loction-description: #BBBBBB;
 
-  /* Portfolio */
-
   --theme-Portfolio-bg: #1C1C1C;
 
   --theme-Portfolio-title: #FFFFFF;
@@ -311,7 +289,6 @@ html {
   --theme-portfolio-btn-bg-hover: #f26c53;
   --theme-portfolio-btn-bg: #303030;
 
-  /* Shared & Semantic */
   --theme-app-bg: #121212;
   --theme-error: #FF4D4F;
   --theme-counter-text: #999999;
@@ -348,8 +325,6 @@ body {
     color 0.3s ease;
 }
 
-/* Testimonials Swiper Pagination */
-
 .testimonial-pagination .swiper-pagination-bullet {
   width: 7px;
   height: 7px;
@@ -366,7 +341,6 @@ body {
   background: #d97662;
 }
 
-/* Hide Swiper's default navigation */
 .testimonials-swiper .swiper-button-prev,
 .testimonials-swiper .swiper-button-next {
   display: none;

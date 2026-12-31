@@ -1,7 +1,3 @@
-// ============================================================
-// src/data/ContactUs.js — central data file for ContactUs page.
-// ============================================================
-
 export const ContactUs = {
   intro: {
     heading: "Contact ",
@@ -31,6 +27,14 @@ export const ContactUs = {
       "Reach out to us anytime, we’ll get back to you as quickly as possible.",
     messageMaxLength: 120,
     allowedEmailDomains: ["gmail.com", "outlook.in", "yahoo.com", "yahoo.in"],
+    nameFields: [
+      { name: "firstName", type: "text", placeholder: "First Name" },
+      { name: "lastName", type: "text", placeholder: "Last Name" },
+    ],
+    contactFields: [
+      { name: "email", type: "email", placeholder: "Email Address", icon: "mail" },
+      { name: "phone", type: "tel", placeholder: "Phone Number", icon: "phone" },
+    ],
   },
 };
 

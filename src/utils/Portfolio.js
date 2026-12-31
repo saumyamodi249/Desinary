@@ -1,7 +1,3 @@
-// ============================================================
-// src/utils/Portfolio.js — utility helpers for Portfolio page.
-// ============================================================
-
 export function getResponsiveSpan(className) {
   switch (className) {
     case "col-span-4":

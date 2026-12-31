@@ -1,28 +1,22 @@
-// ==========================================================
-// src/data/AboutUs.js — central data file for AboutUs page.
-// ==========================================================
-
-// ---------- Page 1: Hero ----------
 export const heroData = {
   title: [
-    { text: "Discover ", variant: "title" },
-    { text: "Desinary", variant: "org" },
-    { text: "Crafting Intelligent ", variant: "title" },
-    { text: "Interiors, ", variant: "title" },
-    { text: "Uniquely ", variant: "org" },
-    { text: "for ", variant: "title" },
-    { text: "You", variant: "title" },
+    { text: "Discover ", variant: "title", line: 1 },
+    { text: "Desinary", variant: "org", line: 1 },
+    { text: "Crafting Intelligent ", variant: "title", line: 2, breakAfter: "block md:hidden" },
+    { text: "Interiors, ", variant: "title", line: 2 },
+    { text: "Uniquely ", variant: "org", line: 2, breakAfter: "hidden md:block xl:hidden" },
+    { text: "for ", variant: "title", line: 2, breakAfter: "block md:hidden" },
+    { text: "You", variant: "title", line: 2 },
   ],
 
   description:
     "At Desinary, we merge design logic, creativity, and smart technology to craft interiors that are not just beautiful but built around your lifestyle. Whether it's a cozy apartment, a stylish home office, or a compact rental, our AI-powered platform helps you design spaces that feel like you, with functionality, flow, and flair.",
-  // asset from public/AboutUs/2nd.webp
+
   bgImage: "/AboutUs/2nd.webp",
-  // decorative asset from public/AboutUs/1st.webp
+
   decorSvg: "/AboutUs/1st.webp",
 };
 
-// ---------- Page 2: Vision / Mission / Story ----------
 export const visionMissionStoryData = [
   {
     id: "vision",
@@ -44,15 +38,12 @@ export const visionMissionStoryData = [
   },
 ];
 
-// ---------- Page 3: Investment Banner ----------
 export const investmentBannerData = {
   heading: "Build Tomorrow's World Now An Investment Platform To Enable You",
-  // TODO: is banner ke liye alag image public/AboutUs mein daal dena,
-  // abhi ke liye 2nd.webp hi reuse ho raha hai
+
   Image: "/AboutUs/2nd.webp",
 };
 
-// ---------- Page 4: Team ----------
 export const teamData = {
   heading: [
     { text: "The Minds ", variant: "title" },

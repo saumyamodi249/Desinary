@@ -1,7 +1,3 @@
-// ============================================================
-// src/animation/ContactUs.js — motion configs for ContactUs sections.
-// ============================================================
-
 export const CONTACT_SECTION_MOTION = {
   initial: { opacity: 0, y: 24 },
   whileInView: { opacity: 1, y: 0 },

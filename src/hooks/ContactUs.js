@@ -1,7 +1,3 @@
-// ============================================================
-// src/hooks/ContactUs.js — custom hooks for ContactUs page.
-// ============================================================
-
 import { useState } from "react";
 import { INITIAL_CONTACT_FORM, validateContactForm } from "../utils/ContactUs";
 

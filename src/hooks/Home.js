@@ -1,7 +1,3 @@
-// ============================================================
-// src/hooks/Home.js — custom hooks for Home page sections.
-// ============================================================
-
 import { useEffect, useRef, useState } from "react";
 import { animate, useInView } from "motion/react";
 import { BEFORE_AFTER_SPLIT_ANIMATION } from "../animation/Home";

@@ -1,7 +1,3 @@
-// ============================================================
-// src/utils/Common.js — shared utility helpers.
-// ============================================================
-
 export function scrollToTopSmooth() {
   window.scrollTo({
     top: 0,

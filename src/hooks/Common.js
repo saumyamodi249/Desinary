@@ -1,7 +1,3 @@
-// ============================================================
-// src/hooks/Common.js — shared custom hooks.
-// ============================================================
-
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { scrollToTopSmooth } from "../utils/Common";
