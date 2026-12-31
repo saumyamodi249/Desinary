@@ -60,7 +60,7 @@ export default function Hero() {
         md:bg-center
       "
       style={{
-        backgroundImage: "url('/Home/1st/bed.svg')",
+        backgroundImage: "url('/Home/1st/bed.webp')",
       }}
     >
       {/* =====================================================
@@ -376,7 +376,7 @@ export default function Hero() {
                 amount: 0,
                 margin: "0px 0px -50px 0px",
               }}
-              src="/Home/1st/4th person.svg"
+              src="/Home/1st/4th person.webp"
               alt="Client"
               className="
                 relative
@@ -418,7 +418,7 @@ export default function Hero() {
                 amount: 0,
                 margin: "0px 0px -50px 0px",
               }}
-              src="/Home/1st/3rd person.svg"
+              src="/Home/1st/3rd person.webp"
               alt="Client"
               className="
                 relative
@@ -463,7 +463,7 @@ export default function Hero() {
                 amount: 0,
                 margin: "0px 0px -50px 0px",
               }}
-              src="/Home/1st/2nd person.svg"
+              src="/Home/1st/2nd person.webp"
               alt="Client"
               className="
                 relative
@@ -508,7 +508,7 @@ export default function Hero() {
                 amount: 0,
                 margin: "0px 0px -50px 0px",
               }}
-              src="/Home/1st/1st person.svg"
+              src="/Home/1st/1st person.webp"
               alt="Client"
               className="
                 relative

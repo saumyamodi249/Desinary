@@ -76,28 +76,28 @@ export const journey = {
       title: "Sign Up and Register",
       description:
         "Get started by creating your Desinary account. The quick and secure sign-up process opens the door to your personalized interior design journey. Whether you're a homeowner or a design enthusiast, Desinary adapts to your needs. Gain access to powerful AI tools and intuitive manual features—all in one smart platform.",
-      image: "/Home/2nd/1st.svg",
+      image: "/Home/2nd/1st.webp",
     },
     {
       number: "02",
       title: "Select Your Design Input",
       description:
         "Kickstart your project by uploading basic room inputs—images, measurements, or a simple room scan. Then, define your design vision:Choose a preferred interior style (e.g. Japandi, Boho, Modern Luxe, Scandinavian, etc.)Set your design goals (maximize space, create a cozy vibe, add multifunctional furniture)Choose your budget range so our system aligns layout suggestions and product picks with your financial comfortDesinary’s AI uses this data to build a design logic tailored to your space type, usage pattern, and personality—eliminating guesswork right from the start.",
-      image: "/Home/2nd/2nd.svg",
+      image: "/Home/2nd/2nd.webp",
     },
     {
       number: "03",
       title: "Personalize Your Space with Style and Furniture",
       description:
         "Once your 3D room model is ready, explore a range of interior styles tailored to you. After selecting a style, you can manually place furniture or let Desinary auto-generate a furnished space from a predefined list. Every detail reflects your vision.",
-      image: "/Home/2nd/3rd.svg",
+      image: "/Home/2nd/3rd.webp",
     },
     {
       number: "04",
       title: "Design with AI-Powered Assistance",
       description:
         "Describe your interior preferences using voice or text, and Desinary’s AI will automatically generate a complete room layout with matching styles and furniture. The design is fully editable, giving you the freedom to fine-tune each element to match your vision perfectly. You can also review detailed pricing at the end to keep track of your budget.",
-      image: "/Home/2nd/4th.svg",
+      image: "/Home/2nd/4th.webp",
     },
   ],
   result: {
@@ -105,7 +105,7 @@ export const journey = {
     titleHighlight: "Result",
     titlePostfix: ", You Will Get",
 
-    image: "/Home/2nd/5th.svg",
+    image: "/Home/2nd/5th.webp",
 
     points: [
       "A fully customized layout ready for execution",
@@ -129,7 +129,7 @@ export const features = {
       heading: "Start your project your way.",
       description:
         "Upload room photos, measurements, or scanned layouts, or choose from existing templates to begin designing instantly. Desinary adapts to the input method that best suits your space and comfort level.",
-      image: "/Home/3rd/1st.svg",
+      image: "/Home/3rd/1st.webp",
     },
 
     {
@@ -137,7 +137,7 @@ export const features = {
       heading: "Let our intelligent engine do the heavy lifting.",
       description:
         "Describe your preferences through voice or text, and Desinary's AI will generate a complete, style-aligned layout—complete with furniture suggestions, functional zoning, and optimized spacing logic.",
-      image: "/Home/3rd/2nd.svg",
+      image: "/Home/3rd/2nd.webp",
     },
 
     {
@@ -145,7 +145,7 @@ export const features = {
       heading: "Love to get hands-on? You can.",
       description:
         "Use our intuitive drag-and-drop interface to manually place furniture, adjust finishes, change colors, or refine layout details—all in a fully interactive 3D environment that reflects your unique style.",
-      image: "/Home/3rd/3rd.svg",
+      image: "/Home/3rd/3rd.webp",
     },
 
     {
@@ -153,7 +153,7 @@ export const features = {
       heading: "Design that fits your aesthetic—and your wallet.",
       description:
         "Select styles and budget; Desinary suggests furniture and layouts tailored to your design and cost preferences.",
-      image: "/Home/3rd/4th.svg",
+      image: "/Home/3rd/4th.webp",
     },
 
     {
@@ -161,14 +161,14 @@ export const features = {
       heading: "Know what you're getting before you commit.",
       description:
         "View furniture costs and total pricing dynamically, with full transparency before proceeding to checkout.",
-      image: "/Home/3rd/5th.svg",
+      image: "/Home/3rd/5th.webp",
     },
   ],
 };
 export const transformBanner = {
   title: "Transform Your Space Into A Masterpiece With Our Design Platform.",
   image:
-    "/Home/4th/hall.png",
+    "/Home/4th/hall.webp",
 };
 export const testimonials = {
   titlePrefix: "Voices of Satisfaction —",
