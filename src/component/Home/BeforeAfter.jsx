@@ -20,9 +20,9 @@ export default function BeforeAfter() {
 
       <h2 className="font-poppins text-[24px] md:text-[36px] lg:text-5xl font-semibold text-[var(--theme-BeforeAfter-title)] leading-tight md:leading-snug">
         {beforeAfter.titlePrefix}
-        <span className="text-[var(--theme-BeforeAfter-text-org)]">
+        <div className="inline text-[var(--theme-BeforeAfter-text-org)]">
           {beforeAfter.titleHighlight}
-        </span>
+        </div>
 
         <br className="inline md:hidden" />
         {beforeAfter.titleSuffix}

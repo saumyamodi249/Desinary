@@ -22,24 +22,24 @@ const Portfolioshow = () => {
         <div className="max-w-2xl lg:max-w-xl">
           <h2 className="text-center lg:text-left text-[24px] md:text-[36px] lg:text-5xl font-semibold text-[var(--theme-Portfolio-title)] leading-normal tracking-tight md:tracking-normal mb-4 md:mb-6 lg:mb-[64.19px]">
 
-            <span className="inline md:hidden">
+            <div className="inline md:hidden">
               {portfolioHeading.titleLine1}
               <br />
               {portfolioHeading.titleLine2Normal}{portfolioHeading.titleLine2Highlight}{" "}
-              <span className="text-[var(--theme-Portfolio-org)]">
+              <div className="inline text-[var(--theme-Portfolio-org)]">
                 {portfolioHeading.titleLine2End?.trim()}
-              </span>
+              </div>
 
-            </span>
+            </div>
 
-            <span className="hidden md:inline">
+            <div className="hidden md:inline">
               {portfolioHeading.titleLine1} {portfolioHeading.titleLine2Normal}{portfolioHeading.titleLine2Highlight}
               <br />
-            </span>
+            </div>
 
-            <span className="hidden md:inline text-[var(--theme-Portfolio-org)]">
+            <div className="hidden md:inline text-[var(--theme-Portfolio-org)]">
               {portfolioHeading.titleLine2End?.trim()}
-            </span>
+            </div>
 
           </h2>
 

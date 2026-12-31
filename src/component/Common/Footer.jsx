@@ -184,7 +184,7 @@ export default function Footer() {
                       alt={item.alt}
                       className={item.iconClassName}
                     />
-                    <span className={item.textClassName}>{item.text}</span>
+                    <div className={`inline ${item.textClassName}`}>{item.text}</div>
 
                   </a>
 

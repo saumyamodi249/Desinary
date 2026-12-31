@@ -9,11 +9,11 @@ export default function Journey() {
       <div className="mb-8 md:mb-12 lg:mb-[60px] flex flex-col items-center gap-4 md:gap-6 text-center px-4 md:px-10 lg:px-0">
         <h2 className="text-[24px] md:text-4xl lg:text-5xl font-semibold text-[var(--theme-journey-title)]">
           {journey.titlePrefix}{" "}
-          <span className="text-[var(--theme-bg-bg-box-hover)]">
+          <div className="inline text-[var(--theme-bg-bg-box-hover)]">
             {journey.titleHighlight}
-          </span>
+          </div>
 
-          <span> {journey.titlePostfix}</span>
+          <div className="inline"> {journey.titlePostfix}</div>
 
         </h2>
 
@@ -43,9 +43,9 @@ export default function Journey() {
               </div>
 
               <div className="flex w-full flex-col justify-center items-center lg:items-start text-center lg:text-left gap-2 md:gap-3 px-1 sm:px-3 md:px-4 lg:w-[46%] lg:px-6">
-                <span className="text-[16px] md:text-base lg:text-xl font-medium text-[var(--theme-journey-number)] text-center lg:text-left">
+                <div className="inline text-[16px] md:text-base lg:text-xl font-medium text-[var(--theme-journey-number)] text-center lg:text-left">
                   {step.number}
-                </span>
+                </div>
 
                 <h3 className="text-base md:text-base lg:text-xl font-medium text-[var(--theme-journey-title)] text-center lg:text-left">
                   {step.title}
@@ -78,9 +78,9 @@ export default function Journey() {
 
               <h3 className="text-[18px] md:text-[20px] font-semibold tracking-tight text-[var(--theme-journey-title)] text-center lg:text-left">
                 {journey.result.titlePrefix}{" "}
-                <span className="text-coral-500">
+                <div className="inline text-coral-500">
                   {journey.result.titleHighlight}
-                </span>
+                </div>
 
                 {journey.result.titlePostfix}
               </h3>
@@ -91,13 +91,13 @@ export default function Journey() {
                     key={index}
                     className="flex items-start gap-3"
                   >
-                    <span className="mt-1 shrink-0">
+                    <div className="inline mt-1 shrink-0">
                       <img
                         src="/Home/2nd/double right.svg"
                         alt=""
                         className="mx-1 h-5 w-5 object-contain"
                       />
-                    </span>
+                    </div>
 
                     <p className="text-[13px] md:text-sm leading-relaxed text-[var(--theme-journey-description)]">
                       {point}

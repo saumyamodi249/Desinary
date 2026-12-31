@@ -20,9 +20,9 @@ export default function InvestmentBanner() {
           className="flex h-auto w-full max-w-[340px] md:max-w-[720px] lg:max-w-[780px] items-center justify-center rounded-lg bg-black/60 text-center shadow-2xl backdrop-blur-sm"
         >
           <h2 className="text-center text-[20px] md:text-[24px] lg:text-[32px] font-bold tracking-tight text-white capitalize leading-snug lg:leading-tight">
-            <span className="block py-4 md:py-6 lg:py-8 px-6 md:px-8 lg:px-12">
+            <div className="block py-4 md:py-6 lg:py-8 px-6 md:px-8 lg:px-12">
               {investmentBannerData.heading}
-            </span>
+            </div>
 
           </h2>
 

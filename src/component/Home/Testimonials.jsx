@@ -27,20 +27,20 @@ export default function Testimonials() {
           <div>
             <h2 className="text-2xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-[var(--theme-bg-Testimonials-title-text)] leading-snug">
 
-              <span className="inline md:hidden lg:inline">
+              <div className="inline md:hidden lg:inline">
                 {testimonials.titlePrefix}
                 <br />
                 {testimonials.titleLine2Prefix}
-              </span>
+              </div>
 
-              <span className="hidden md:inline lg:hidden">
+              <div className="hidden md:inline lg:hidden">
                 {testimonials.titlePrefix} {testimonials.titleLine2Prefix}
                 <br />
-              </span>
+              </div>
 
-              <span className="text-[var(--theme-accent-text)]">
+              <div className="inline text-[var(--theme-accent-text)]">
                 {testimonials.titleHighlight}
-              </span>
+              </div>
 
             </h2>
 
@@ -131,12 +131,12 @@ export default function Testimonials() {
                     {Array.from({
                       length: review.rating,
                     }).map((_, starIndex) => (
-                      <span
+                      <div
                         key={starIndex}
-                        className="text-[17px] md:text-[22px] leading-none text-[var(--theme-testimonial-accent)]"
+                        className="inline text-[17px] md:text-[22px] leading-none text-[var(--theme-testimonial-accent)]"
                       >
                         ★
-                      </span>
+                      </div>
 
                     ))}
                   </div>

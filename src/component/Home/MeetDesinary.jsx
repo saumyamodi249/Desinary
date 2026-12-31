@@ -33,20 +33,20 @@ export default function MeetDesinary() {
 
           <div className="flex w-full items-center justify-center mx-auto lg:max-w-[600px] lg:items-start lg:justify-start lg:mx-0">
             <h2 className="w-full text-center text-[24px] font-semibold text-[var(--theme-title-text)] mb-6 md:text-[36px] md:leading-[1.3] lg:max-w-[750px] lg:text-left lg:text-[48px] lg:leading-tight lg:-translate-x-16 lg:-translate-y-4">
-              <span className="block">
-                <span className="text-[var(--theme-accent-text)]">
+              <div className="block">
+                <div className="inline text-[var(--theme-accent-text)]">
                   {meetDesinary.titleHighlight}
-                </span>{" "}
+                </div>{" "}
 
-                <span className="text-[var(--theme-bg-MeetDesinary)]">
+                <div className="inline text-[var(--theme-bg-MeetDesinary)]">
                   {meetDesinary.titleSuffix}
-                </span>
+                </div>
 
-              </span>
+              </div>
 
-              <span className="block text-[var(--theme-accent-text)]">
+              <div className="block text-[var(--theme-accent-text)]">
                 {meetDesinary.titleHighlight2}
-              </span>
+              </div>
 
             </h2>
 

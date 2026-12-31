@@ -50,15 +50,15 @@ export default function Hero() {
           {...HERO_TITLE_LINE2_MOTION}
           className="mx-auto max-w-full text-center font-[Poppins] font-semibold align-middle text-[var(--theme-hero-title)] mb-4 text-[24px] leading-[1.2] md:mb-5 md:max-w-[650px] md:text-[36px] md:leading-[1.15] lg:mx-0 lg:mb-6 lg:max-w-2xl lg:text-left lg:text-[48px] lg:leading-tight"
         >
-          <span className="whitespace-nowrap">
+          <div className="inline whitespace-nowrap">
             {hero.titleLine2Prefix}
-          </span>{" "}
+          </div>{" "}
 
-          <span
+          <div
             className="mt-1 block text-[var(--theme-hero-accent)] md:mt-0 md:inline"
           >
             {hero.titleLine2Highlight}
-          </span>
+          </div>
 
         </motion.h1>
 
@@ -116,7 +116,7 @@ export default function Hero() {
             className="flex items-center justify-center gap-1 mt-0 md:mt-0 lg:mt-[-3px] lg:justify-start"
           >
 
-            <span
+            <div
               className="flex items-center font-semibold text-[var(--theme-hero-title)] text-[20px] md:text-[20px] lg:text-[30px]"
             >
               {clientCount}
@@ -124,13 +124,13 @@ export default function Hero() {
               <PiPlusThin
                 className="h-4 w-4 md:h-4 md:w-4 lg:h-6 lg:w-6"
               />
-            </span>
+            </div>
 
-            <span
-              className="font-semibold text-[var(--theme-hero-accent)] text-[20px] md:text-[20px] lg:text-[30px]"
+            <div
+              className="inline font-semibold text-[var(--theme-hero-accent)] text-[20px] md:text-[20px] lg:text-[30px]"
             >
               {hero.clientLabel || "Clients"}
-            </span>
+            </div>
 
           </motion.div>
 

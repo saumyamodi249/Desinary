@@ -23,16 +23,16 @@ const Team = () => {
             <h2 className="text-[24px] md:text-[34px] lg:text-[48px] font-semibold leading-[1.3] text-[var(--theme-magic-title)]">
               {Array.isArray(teamData.heading) ? (
                 teamData.heading.map((part, idx) => (
-                  <span
+                  <div
                     key={idx}
-                    className={
+                    className={`inline ${
                       part.variant === "org"
                         ? "text-[var(--theme-org)]"
                         : "text-[var(--theme-magic-title)]"
-                    }
+                    }`}
                   >
                     {part.text}
-                  </span>
+                  </div>
 
                 ))
               ) : (

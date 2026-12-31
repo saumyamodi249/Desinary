@@ -21,9 +21,9 @@ const Location = () => {
           <h2 className="mb-4 md:mb-6 lg:mb-8 text-[28px] md:text-[36px] lg:text-5xl font-semibold text-[var(--theme-loction-title)]">
             {locationData.intro.heading}
 
-            <span className="text-[var(--theme-loction-org)]">
+            <div className="inline text-[var(--theme-loction-org)]">
               {locationData.intro.headingAccent}
-            </span>
+            </div>
 
           </h2>
 

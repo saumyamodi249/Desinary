@@ -26,13 +26,13 @@ export default function FAQ() {
             }}
           >
             {faq.titlePrefix}
-            <span
+            <div className="inline"
               style={{
                 color: "var(--theme-FAQ-text-org)",
               }}
             >
               {faq.titleHighlight}
-            </span>
+            </div>
 
           </h2>
 
@@ -70,13 +70,13 @@ export default function FAQ() {
                   aria-expanded={isOpen}
                   className="group flex w-full items-center justify-between rounded-[4px] bg-transparent px-3 md:px-4 py-4 md:py-5 font-[Poppins] text-[16px] md:text-[18px] lg:text-[20px] font-medium text-left text-[var(--theme-FAQ-text)] transition-all duration-300 hover:bg-[var(--theme-FAQ-text-hover)] hover:text-white"
                 >
-                  <span
-                    className="pr-4 md:pr-6 font-[Poppins] text-[16px] md:text-[18px] lg:text-[20px] font-medium leading-[150%] text-[var(--theme-FAQ-text)] transition-colors duration-300 group-hover:text-white"
+                  <div
+                    className="inline pr-4 md:pr-6 font-[Poppins] text-[16px] md:text-[18px] lg:text-[20px] font-medium leading-[150%] text-[var(--theme-FAQ-text)] transition-colors duration-300 group-hover:text-white"
                   >
                     {item.question}
-                  </span>
+                  </div>
 
-                  <span
+                  <div
                     className="flex h-6 w-6 shrink-0 items-center justify-center text-[var(--theme-FAQ-text)] transition-colors duration-300 group-hover:text-white"
                   >
                     {isOpen ? (
@@ -84,7 +84,7 @@ export default function FAQ() {
                     ) : (
                       <IoIosArrowDown className="text-[18px]" />
                     )}
-                  </span>
+                  </div>
 
                 </button>
 

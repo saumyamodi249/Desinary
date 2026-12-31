@@ -22,14 +22,14 @@ export default function TransformBanner() {
           className="flex h-auto w-full max-w-[340px] md:max-w-[620px] lg:max-w-[780px] items-center justify-center rounded-xl bg-black/60 px-6  lg:px-20 py-4  lg:py-8 text-center font-bold shadow-2xl backdrop-blur-md border border-white/10"
         >
           <h2 className="text-center text-xl md:text-2xl lg:text-[32px] font-bold tracking-tight text-white capitalize">
-            <span className="block whitespace-normal lg:whitespace-nowrap">
+            <div className="block whitespace-normal lg:whitespace-nowrap">
               {line1}
-            </span>
+            </div>
 
             {line2 && (
-              <span className="block whitespace-normal lg:whitespace-nowrap  lg:mt-[10px]">
+              <div className="block whitespace-normal lg:whitespace-nowrap  lg:mt-[10px]">
                 {line2}
-              </span>
+              </div>
 
             )}
           </h2>

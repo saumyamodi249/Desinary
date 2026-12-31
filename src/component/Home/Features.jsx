@@ -12,22 +12,22 @@ export default function Features() {
 
           <div className="w-full font-poppins text-2xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-[var(--theme-Features-heading)] mb-2 md:mb-4 lg:mb-0 text-center lg:text-left">
 
-            <span className="inline lg:block">
+            <div className="inline lg:block">
               {features.titleLine1}{" "}
-              <span className="inline lg:hidden">{features.titleLine2Prefix}</span>
+              <div className="inline lg:hidden">{features.titleLine2Prefix}</div>
 
-            </span>
+            </div>
 
-            <span className="block md:inline lg:block">
-              <span className="hidden lg:inline">{features.titleLine2Prefix}{" "}</span>
+            <div className="block md:inline lg:block">
+              <div className="hidden lg:inline">{features.titleLine2Prefix}{" "}</div>
 
-              <span className="hidden md:inline lg:hidden">{" "}</span>
+              <div className="hidden md:inline lg:hidden">{" "}</div>
 
-              <span className="text-[var(--theme-accent-text)]">
+              <div className="inline text-[var(--theme-accent-text)]">
                 {features.titleHighlight}
-              </span>
+              </div>
 
-            </span>
+            </div>
 
           </div>
 

@@ -22,9 +22,9 @@ const Contact = () => {
           <div className="text-center lg:text-left">
             <h2 className="mb-4 lg:mb-8 text-2xl md:text-[36px] lg:text-5xl font-semibold text-[var(--theme-Contact-title)]">
               {ContactUs.intro.heading}
-              <span className="text-[var(--theme-Contact-org)]">
+              <div className="inline text-[var(--theme-Contact-org)]">
                 {ContactUs.intro.headingAccent}
-              </span>
+              </div>
 
             </h2>
 
@@ -145,9 +145,9 @@ const Contact = () => {
                  )} px-3.5 h-[111px] pb-6 resize-none overflow-y-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden`}
               />
 
-              <span className="pointer-events-none absolute bottom-2 right-3 text-xs text-[var(--theme-counter-text)]">
+              <div className="inline pointer-events-none absolute bottom-2 right-3 text-xs text-[var(--theme-counter-text)]">
                 {formData.message.length}/{ContactUs.form.messageMaxLength || 120}
-              </span>
+              </div>
 
               {errors.message && (
                 <p className="mt-1.5 text-sm text-[var(--theme-error)]">

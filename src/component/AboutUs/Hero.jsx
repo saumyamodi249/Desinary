@@ -9,29 +9,29 @@ const Hero = () => {
       <div className="w-full max-w-[1200px] text-center mb-6 md:mb-8 lg:mb-10">
         <h1 className="text-[24px] md:text-[36px] lg:text-[48px] font-semibold text-center mb-4 md:mb-5 lg:mb-6 leading-[34px] md:leading-[1.25] lg:leading-[1.25] w-full break-words">
           {[1, 2].map((lineNumber) => (
-            <span
+            <div
               key={lineNumber}
-              className={lineNumber === 2 ? "block xl:whitespace-nowrap" : "block"}
+              className={`inline ${lineNumber === 2 ? "block xl:whitespace-nowrap" : "block"}`}
             >
               {heroData.title
                 .filter((part) => part.line === lineNumber)
                 .map((part, index) => (
-                  <span key={`${lineNumber}-${index}`}>
-                    <span
-                      className={
+                  <div className="inline" key={`${lineNumber}-${index}`}>
+                    <div
+                      className={`inline ${
                         part.variant === "org"
                           ? "text-[var(--theme-org)]"
                           : "text-[var(--theme-title)]"
-                      }
+                      }`}
                     >
                       {part.text}
-                    </span>
+                    </div>
 
                     {part.breakAfter && <br className={part.breakAfter} />}
-                  </span>
+                  </div>
 
                 ))}
-            </span>
+            </div>
 
           ))}
         </h1>
