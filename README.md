@@ -1,16 +1,133 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 🛋️ Desinary
 
-Currently, two official plugins are available:
+### **Imagine your space. Design it effortlessly.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*An AI-inspired interior design web app with curated room showcases, smooth carousels, and fluid animations.*
 
-## React Compiler
+<p>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swiper-6332F6?style=for-the-badge&logo=swiper&logoColor=white" />
+</p>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## ✨ Features
+
+### Design Showcase
+- **Curated interior sections** — editorial landing layout tailored for discovering room concepts and modern styles
+- **Responsive design** — adapted cleanly across mobile, tablet, and desktop viewports
+
+### Motion & Interactions
+- **Interactive carousels** — touch-friendly sliders and galleries powered by **Swiper**
+- **Fluid page animations** — scroll and entrance transitions built with **Motion**
+
+### Architecture
+- **Modular structure** — separated into `animation`, `component`, `data`, `hooks`, and `utils`
+- **Fast tooling** — powered by **Vite 8** bundling and **Oxlint** linting
+---
+
+## 🗂️ Project Structure
+
+```text
+└── src/
+    ├── App.jsx                           # Root app component & routing
+    ├── index.css                         # Tailwind CSS theme tokens & global styles
+    ├── main.jsx                          # React entry point
+    ├── animation/
+    │   ├── AboutUs.js                    # Motion animation config (About Us)
+    │   ├── Common.js                     # Motion animation config (Common)
+    │   ├── ContactUs.js                  # Motion animation config (Contact Us)
+    │   ├── Home.js                       # Motion animation config (Home)
+    │   └── Portfolio.js                  # Motion animation config (Portfolio)
+    ├── component/
+    │   ├── AboutUs/
+    │   │   ├── AboutUsPage.jsx           # About Us Page component
+    │   │   ├── Hero.jsx                  # Hero component
+    │   │   ├── InvestmentBanner.jsx      # Investment Banner component
+    │   │   ├── Team.jsx                  # Team component
+    │   │   └── VisionMissionStory.jsx    # Vision Mission Story component
+    │   ├── Common/
+    │   │   ├── Footer.jsx                # Footer component
+    │   │   ├── Navbar.jsx                # Navbar component
+    │   │   └── PageTransition.jsx        # Page Transition component
+    │   ├── ContactUs/
+    │   │   ├── Contact.jsx               # Contact component
+    │   │   ├── ContactUsPage.jsx         # Contact Us Page component
+    │   │   └── Location.jsx              # Location component
+    │   ├── Home/
+    │   │   ├── BeforeAfter.jsx           # Before After component
+    │   │   ├── FAQ.jsx                   # FAQ component
+    │   │   ├── Features.jsx              # Features component
+    │   │   ├── Hero.jsx                  # Hero component
+    │   │   ├── HomePage.jsx              # Home Page component
+    │   │   ├── Journey.jsx               # Journey component
+    │   │   ├── MeetDesinary.jsx          # Meet Desinary component
+    │   │   ├── Testimonials.jsx          # Testimonials component
+    │   │   └── TransformBanner.jsx       # Transform Banner component
+    │   └── Portfolio/
+    │       ├── PortfolioPage.jsx         # Portfolio Page component
+    │       └── Portfolioshow.jsx         # Portfolioshow component
+    ├── data/
+    │   ├── AboutUs.js                    # Static data (About Us)
+    │   ├── Common.js                     # Static data (Common)
+    │   ├── ContactUs.js                  # Static data (Contact Us)
+    │   ├── Home.js                       # Static data (Home)
+    │   └── Portfolio.js                  # Static data (Portfolio)
+    ├── hooks/
+    │   ├── AboutUs.js                    # Custom hook (About Us)
+    │   ├── Common.js                     # Custom hook (Common)
+    │   ├── ContactUs.js                  # Custom hook (Contact Us)
+    │   ├── Home.js                       # Custom hook (Home)
+    │   └── Portfolio.js                  # Custom hook (Portfolio)
+    └── utils/
+        ├── AboutUs.js                    # Helper utilities (About Us)
+        ├── Common.js                     # Helper utilities (Common)
+        ├── ContactUs.js                  # Helper utilities (Contact Us)
+        ├── Home.js                       # Helper utilities (Home)
+        └── Portfolio.js                  # Helper utilities (Portfolio)
+
+public/                             # Static images, icons & media assets
+```
+
+---
+
+## 🔧 Installation & Setup
+
+### 1️⃣ Clone Repository
+
+``bash
+git clone https://github.com/saumyamodi249/Desinary.git
+cd Desinary
+``
+
+### 2️⃣ Install Dependencies
+
+``bash
+npm install
+``
+
+### 3️⃣ Run the Project
+
+``bash
+npm run dev
+``
+
+---
+
+## License
+
+Desinary is **licensed** under the [MIT License](LICENSE).
+---
+
+<div align="center">
+
+Built by **Saumya Modi** · [@saumyamodi249](https://github.com/saumyamodi249)
+
+</div>
